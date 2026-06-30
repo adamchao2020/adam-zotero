@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adam Zotero Fulltext Summary"
+  short_description: "Create reviewed Zotero full-text summaries"
+  default_prompt: "Use $adam-zotero-fulltext-summary to read original Zotero PDFs and write reviewed full-text summary notes."

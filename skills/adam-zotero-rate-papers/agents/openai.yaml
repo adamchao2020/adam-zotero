@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adam Zotero Rate Papers"
+  short_description: "Rate Zotero papers with auditable tags"
+  default_prompt: "Use $adam-zotero-rate-papers to classify and rate Zotero papers with a safe audit trail."
