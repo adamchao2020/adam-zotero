@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adam Zotero PDF2zh"
+  short_description: "Batch translate Zotero PDFs with pdf2zh"
+  default_prompt: "Use $adam-zotero-pdf2zh-translate to translate Zotero full-text PDFs with pdf2zh and verify bilingual attachments."

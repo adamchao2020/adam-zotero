@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adam Zotero PDF Attach"
+  short_description: "Match downloaded PDFs to Zotero items"
+  default_prompt: "Use $adam-zotero-match-attach-pdfs to match downloaded full-text PDFs to missing Zotero items and attach them safely."
